@@ -15,6 +15,11 @@
 
 </div>
 
+## Project Ecosystem
+
+* **SagaOfTheAylopors** (current repository) — a Java mobile app and web CRM panel for managing game status.
+* **[SagaOfTheAylopors_ML](https://github.com/SaruBeatz/SagaOfTheAylopors_ML)** — a machine learning component: log preprocessing, predictive model selection, and user profile classification.
+
 > **Localization Status:**
 > - **Russian (RU):** Fully supported (100%).
 > - **English (EN):** Core UI and system controls translated (~10%). Narrative dialogue trees and story scenarios are stored in JSON assets in Russian (translation in progress).
@@ -194,6 +199,11 @@
 </p>
 
 </div>
+
+## Экосистема проекта
+
+* **SagaOfTheAylopors** (текущий репозиторий) — мобильное приложение на Java и Web CRM-панель для управления состоянием игры.
+* **[SagaOfTheAylopors_ML](https://github.com/SaruBeatz/SagaOfTheAylopors_ML)** — компонент машинного обучения: препроцессинг логов, выбор прогностических моделей и классификация профилей пользователей.
 
 > **Статус локализации:**
 > - **Русский язык (RU):** Полная поддержка (100%).
